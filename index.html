@@ -1,0 +1,430 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Afroj Clinic | Dr. MO. Shadab Khan</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body class="font-['Poppins'] bg-gradient-to-br from-pink-50 via-white to-sky-50 text-gray-800">
+    <!-- Navigation -->
+    <nav class="bg-gradient-to-br from-rose-600 via-pink-500 to-sky-500 text-white shadow-xl">
+        <div class="container mx-auto px-6 py-4">
+            <div class="flex items-center justify-between">
+                <div class="flex items-center">
+                    <span class="text-2xl font-bold tracking-wide" data-i18n="nav.brand">Afroj Clinic</span>
+                </div>
+                <div class="hidden md:flex items-center space-x-8">
+                    <a href="#home" class="hover:text-sky-100 transition" data-i18n="nav.home">Home</a>
+                    <a href="#services" class="hover:text-sky-100 transition" data-i18n="nav.services">Services</a>
+                    <a href="#contact" class="hover:text-sky-100 transition" data-i18n="nav.contact">Contact</a>
+                    <select id="languageSelector" data-language-selector class="appearance-none bg-white text-rose-600 px-4 py-2 rounded-full font-medium shadow-sm focus:outline-none focus:ring-2 focus:ring-white/80">
+                        <option value="en">English</option>
+                        <option value="hi">हिन्दी</option>
+                    </select>
+                </div>
+                <button class="md:hidden focus:outline-none" id="mobile-menu-button" aria-label="Toggle navigation">
+                    <i class="fas fa-bars text-2xl"></i>
+                </button>
+            </div>
+            <!-- Mobile menu -->
+            <div class="md:hidden hidden pt-4 space-y-2" id="mobile-menu">
+                <a href="#home" class="block py-2 hover:bg-white/10 px-4 rounded-lg" data-i18n="nav.home">Home</a>
+                <a href="#services" class="block py-2 hover:bg-white/10 px-4 rounded-lg" data-i18n="nav.services">Services</a>
+                <a href="#contact" class="block py-2 hover:bg-white/10 px-4 rounded-lg" data-i18n="nav.contact">Contact</a>
+                <div class="pt-2">
+                    <label for="mobileLanguageSelector" class="block text-sm font-medium text-white/80 mb-2" data-i18n="nav.languageLabel">Select Language</label>
+                    <select id="mobileLanguageSelector" data-language-selector class="w-full appearance-none bg-white text-rose-600 px-4 py-2 rounded-lg font-medium shadow-sm focus:outline-none focus:ring-2 focus:ring-white/80">
+                        <option value="en">English</option>
+                        <option value="hi">हिन्दी</option>
+                    </select>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="bg-gradient-to-br from-rose-50 via-white to-sky-50 py-20">
+        <div class="container mx-auto px-6 flex flex-col md:flex-row items-center">
+            <div class="md:w-1/2 mb-10 md:mb-0">
+                <h1 class="text-4xl md:text-5xl font-bold text-slate-900 mb-6 leading-tight" data-i18n="hero.heading" data-i18n-type="html">
+                    Your Health Is Our <span class="text-gradient">Top Priority</span>
+                </h1>
+                <p class="text-slate-600 text-lg mb-8" data-i18n="hero.subtitle">
+                    Providing compassionate and comprehensive healthcare services with a personal touch.
+                    Your well-being is our mission.
+                </p>
+                <div class="flex flex-col sm:flex-row space-y-4 sm:space-y-0 sm:space-x-4">
+                    <a href="#contact" class="bg-gradient-to-r from-rose-500 via-pink-500 to-sky-500 text-white px-8 py-3 rounded-full font-semibold hover:opacity-90 transition shadow-lg hover:shadow-xl transform hover:-translate-y-1" data-i18n="hero.primaryCta">
+                        Contact Us
+                    </a>
+                    <a href="#services" class="border-2 border-rose-400 text-rose-500 px-8 py-3 rounded-full font-semibold hover:bg-rose-50 transition" data-i18n="hero.secondaryCta">
+                        Our Services
+                    </a>
+                </div>
+            </div>
+            <div class="md:w-1/2 flex justify-center">
+                <div class="relative">
+                    <div class="hero-doctor-frame relative w-80 h-80 md:w-96 md:h-96 rounded-[3rem] shadow-2xl">
+                        <div class="hero-doctor-inner">
+                            <img src="images/shadabimage.jpg" alt="Dr. MO. Shadab Khan" class="w-full h-full object-cover">
+                        </div>
+                    </div>
+                    <div class="absolute -bottom-10 -right-8 w-64 bg-white/95 backdrop-blur p-5 rounded-3xl shadow-2xl border border-rose-100 z-10" data-hero-doctor-card>
+                        <h4 class="text-xl font-semibold text-slate-900 mb-1" data-i18n="about.card.name">Dr. MO. Shadab Khan</h4>
+                        <p class="text-rose-500 text-sm font-medium" data-i18n="about.card.role">General Physician</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="py-20 bg-white/80 backdrop-blur-lg">
+        <div class="container mx-auto px-6">
+            <div class="mb-12 bg-white/90 border border-rose-100 shadow-lg rounded-3xl p-6 text-slate-700 max-w-2xl mx-auto facility-highlight" data-hero-facilities>
+                <h5 class="text-base font-semibold text-rose-500 uppercase tracking-wide mb-2" data-i18n="about.facilities.heading">Clinic Facilities</h5>
+                <p class="text-sm md:text-base leading-relaxed" data-i18n="about.facilities.body">Facilities: Sugar testing, blood pressure monitoring, nebulizer oxygen, blood testing available, treatment for heart, diabetes, and general ailments.</p>
+            </div>
+            <div class="text-center mb-16">
+                <span class="inline-flex items-center px-5 py-2 mb-4 rounded-full text-sm md:text-base font-semibold uppercase tracking-wide bg-rose-100 text-rose-600" data-i18n="services.kicker">Our Expertise</span>
+                <p class="text-slate-500 max-w-3xl mx-auto text-base md:text-lg" data-i18n="services.subtitle">Targeted treatments and long-term care plans designed to relieve chronic ailments and restore everyday comfort.</p>
+                <div class="w-24 h-1 bg-gradient-to-r from-rose-500 via-pink-400 to-sky-400 mx-auto mt-6"></div>
+            </div>
+
+            <div class="flex flex-wrap justify-center gap-6 md:gap-8 services-cards">
+                <div class="bg-gradient-to-br from-rose-50 via-white to-sky-50 p-8 rounded-3xl shadow-lg hover:shadow-xl transition-transform transform hover:-translate-y-2 border border-white/60 inline-flex flex-col items-center text-center">
+                    <div class="w-16 h-16 bg-gradient-to-br from-rose-200 via-pink-100 to-sky-200 rounded-2xl flex items-center justify-center mb-6">
+                        <i class="fas fa-hand-holding-heart text-2xl text-rose-500"></i>
+                    </div>
+                    <h3 class="text-lg md:text-xl font-semibold mb-3 text-slate-900" data-i18n="services.conditions.card1.title">Piles &amp; Fissure Care</h3>
+                </div>
+
+                <div class="bg-gradient-to-br from-rose-50 via-white to-sky-50 p-8 rounded-3xl shadow-lg hover:shadow-xl transition-transform transform hover:-translate-y-2 border border-white/60 inline-flex flex-col items-center text-center">
+                    <div class="w-16 h-16 bg-gradient-to-br from-rose-200 via-pink-100 to-sky-200 rounded-2xl flex items-center justify-center mb-6">
+                        <i class="fas fa-heartbeat text-2xl text-sky-500"></i>
+                    </div>
+                    <h3 class="text-lg md:text-xl font-semibold mb-3 text-slate-900" data-i18n="services.conditions.card2.title">Blood Pressure Management</h3>
+                </div>
+
+                <div class="bg-gradient-to-br from-rose-50 via-white to-sky-50 p-8 rounded-3xl shadow-lg hover:shadow-xl transition-transform transform hover:-translate-y-2 border border-white/60 inline-flex flex-col items-center text-center">
+                    <div class="w-16 h-16 bg-gradient-to-br from-rose-200 via-pink-100 to-sky-200 rounded-2xl flex items-center justify-center mb-6">
+                        <i class="fas fa-dna text-2xl text-rose-500"></i>
+                    </div>
+                    <h3 class="text-lg md:text-xl font-semibold mb-3 text-slate-900" data-i18n="services.conditions.card3.title">Thyroid Disorder Support</h3>
+                </div>
+
+                <div class="bg-gradient-to-br from-rose-50 via-white to-sky-50 p-8 rounded-3xl shadow-lg hover:shadow-xl transition-transform transform hover:-translate-y-2 border border-white/60">
+                    <div class="w-16 h-16 bg-gradient-to-br from-rose-200 via-pink-100 to-sky-200 rounded-2xl flex items-center justify-center mb-6">
+                        <i class="fas fa-lungs text-2xl text-sky-500"></i>
+                    </div>
+                    <h3 class="text-lg md:text-xl font-semibold mb-3 text-slate-900" data-i18n="services.conditions.card4.title">Pneumonia Care</h3>
+                </div>
+
+                <div class="bg-gradient-to-br from-rose-50 via-white to-sky-50 p-8 rounded-3xl shadow-lg hover:shadow-xl transition-transform transform hover:-translate-y-2 border border-white/60">
+                    <div class="w-16 h-16 bg-gradient-to-br from-rose-200 via-pink-100 to-sky-200 rounded-2xl flex items-center justify-center mb-6">
+                        <i class="fas fa-chart-line text-2xl text-rose-500"></i>
+                    </div>
+                    <h3 class="text-lg md:text-xl font-semibold mb-3 text-slate-900" data-i18n="services.conditions.card5.title">High Cholesterol Control</h3>
+                </div>
+
+                <div class="bg-gradient-to-br from-rose-50 via-white to-sky-50 p-8 rounded-3xl shadow-lg hover:shadow-xl transition-transform transform hover:-translate-y-2 border border-white/60">
+                    <div class="w-16 h-16 bg-gradient-to-br from-rose-200 via-pink-100 to-sky-200 rounded-2xl flex items-center justify-center mb-6">
+                        <i class="fas fa-head-side-cough text-2xl text-sky-500"></i>
+                    </div>
+                    <h3 class="text-lg md:text-xl font-semibold mb-3 text-slate-900" data-i18n="services.conditions.card6.title">Asthma &amp; COPD Relief</h3>
+                </div>
+
+                <div class="bg-gradient-to-br from-rose-50 via-white to-sky-50 p-8 rounded-3xl shadow-lg hover:shadow-xl transition-transform transform hover:-translate-y-2 border border-white/60">
+                    <div class="w-16 h-16 bg-gradient-to-br from-rose-200 via-pink-100 to-sky-200 rounded-2xl flex items-center justify-center mb-6">
+                        <i class="fas fa-syringe text-2xl text-rose-500"></i>
+                    </div>
+                    <h3 class="text-lg md:text-xl font-semibold mb-3 text-slate-900" data-i18n="services.conditions.card7.title">Kidney Stone Treatment</h3>
+                </div>
+
+                <div class="bg-gradient-to-br from-rose-50 via-white to-sky-50 p-8 rounded-3xl shadow-lg hover:shadow-xl transition-transform transform hover:-translate-y-2 border border-white/60">
+                    <div class="w-16 h-16 bg-gradient-to-br from-rose-200 via-pink-100 to-sky-200 rounded-2xl flex items-center justify-center mb-6">
+                        <i class="fas fa-toilet-paper text-2xl text-sky-500"></i>
+                    </div>
+                    <h3 class="text-lg md:text-xl font-semibold mb-3 text-slate-900" data-i18n="services.conditions.card8.title">Diarrhoea Management</h3>
+                </div>
+
+                <div class="bg-white/90 p-8 rounded-3xl shadow-lg hover:shadow-xl transition-transform transform hover:-translate-y-2 border border-rose-50 inline-flex flex-col items-center text-center">
+                    <div class="w-16 h-16 bg-gradient-to-br from-rose-200 to-sky-200 rounded-2xl flex items-center justify-center mb-6">
+                        <i class="fas fa-burn text-2xl text-rose-500"></i>
+                    </div>
+                    <h3 class="text-lg md:text-xl font-semibold mb-3 text-slate-900" data-i18n="services.conditions.card9.title">Gas &amp; Acidity Relief</h3>
+                </div>
+
+                <div class="bg-white/90 p-8 rounded-3xl shadow-lg hover:shadow-xl transition-transform transform hover:-translate-y-2 border border-rose-50 inline-flex flex-col items-center text-center">
+                    <div class="w-16 h-16 bg-gradient-to-br from-sky-200 to-pink-200 rounded-2xl flex items-center justify-center mb-6">
+                        <i class="fas fa-vials text-2xl text-sky-500"></i>
+                    </div>
+                    <h3 class="text-lg md:text-xl font-semibold mb-3 text-slate-900" data-i18n="services.conditions.card10.title">Anaemia Treatment</h3>
+                </div>
+
+                <div class="bg-white/90 p-8 rounded-3xl shadow-lg hover:shadow-xl transition-transform transform hover:-translate-y-2 border border-rose-50">
+                    <div class="w-16 h-16 bg-gradient-to-br from-rose-200 to-sky-200 rounded-2xl flex items-center justify-center mb-6">
+                        <i class="fas fa-prescription-bottle-alt text-2xl text-rose-500"></i>
+                    </div>
+                    <h3 class="text-lg md:text-xl font-semibold mb-3 text-slate-900" data-i18n="services.conditions.card11.title">Liver &amp; Gallbladder Care</h3>
+                </div>
+
+                <div class="bg-white/90 p-8 rounded-3xl shadow-lg hover:shadow-xl transition-transform transform hover:-translate-y-2 border border-rose-50">
+                    <div class="w-16 h-16 bg-gradient-to-br from-sky-200 to-pink-200 rounded-2xl flex items-center justify-center mb-6">
+                        <i class="fas fa-allergies text-2xl text-sky-500"></i>
+                    </div>
+                    <h3 class="text-lg md:text-xl font-semibold mb-3 text-slate-900" data-i18n="services.conditions.card12.title">Skin Allergy Relief</h3>
+                </div>
+
+                <div class="bg-white/90 p-8 rounded-3xl shadow-lg hover:shadow-xl transition-transform transform hover:-translate-y-2 border border-rose-50">
+                    <div class="w-16 h-16 bg-gradient-to-br from-rose-200 to-sky-200 rounded-2xl flex items-center justify-center mb-6">
+                        <i class="fas fa-tint text-2xl text-rose-500"></i>
+                    </div>
+                    <h3 class="text-lg md:text-xl font-semibold mb-3 text-slate-900" data-i18n="services.conditions.card13.title">Urinary Burning Relief</h3>
+                </div>
+
+                <div class="bg-white/90 p-8 rounded-3xl shadow-lg hover:shadow-xl transition-transform transform hover:-translate-y-2 border border-rose-50">
+                    <div class="w-16 h-16 bg-gradient-to-br from-sky-200 to-pink-200 rounded-2xl flex items-center justify-center mb-6">
+                        <i class="fas fa-walking text-2xl text-sky-500"></i>
+                    </div>
+                    <h3 class="text-lg md:text-xl font-semibold mb-3 text-slate-900" data-i18n="services.conditions.card14.title">Arthritis Care</h3>
+                </div>
+
+                <div class="bg-white/90 p-8 rounded-3xl shadow-lg hover:shadow-xl transition-transform transform hover:-translate-y-2 border border-rose-50">
+                    <div class="w-16 h-16 bg-gradient-to-br from-rose-200 to-sky-200 rounded-2xl flex items-center justify-center mb-6">
+                        <i class="fas fa-sun text-2xl text-rose-500"></i>
+                    </div>
+                    <h3 class="text-lg md:text-xl font-semibold mb-3 text-slate-900" data-i18n="services.conditions.card15.title">Jaundice Treatment</h3>
+                </div>
+
+                <div class="bg-white/90 p-8 rounded-3xl shadow-lg hover:shadow-xl transition-transform transform hover:-translate-y-2 border border-rose-50">
+                    <div class="w-16 h-16 bg-gradient-to-br from-sky-200 to-pink-200 rounded-2xl flex items-center justify-center mb-6">
+                        <i class="fas fa-thermometer-half text-2xl text-sky-500"></i>
+                    </div>
+                    <h3 class="text-lg md:text-xl font-semibold mb-3 text-slate-900" data-i18n="services.conditions.card16.title">Fever &amp; Infection Care</h3>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Women Health Section -->
+    <section id="women-care" class="py-20 bg-gradient-to-br from-rose-50 via-white to-sky-50">
+        <div class="container mx-auto px-6">
+            <div class="text-center mb-16">
+                <span class="inline-flex items-center px-5 py-2 mb-4 rounded-full text-sm md:text-base font-semibold uppercase tracking-wide bg-white text-rose-500 shadow-sm" data-i18n="women.kicker">Mahila Sambandhi Rog</span>
+                <div class="w-24 h-1 bg-gradient-to-r from-rose-500 via-pink-400 to-sky-400 mx-auto mt-6"></div>
+            </div>
+
+            <div class="flex justify-center women-cards">
+                <div class="women-focus-card facility-highlight bg-white/90 border border-rose-100 shadow-lg rounded-3xl p-8 text-slate-700 max-w-3xl">
+                    <h3 class="text-base font-semibold text-rose-500 uppercase tracking-wide mb-4" data-i18n="women.focus.title">Comprehensive Women's & Fever Care</h3>
+                    <p class="text-base md:text-lg leading-relaxed" data-i18n="women.focus.body">?????: ?????, ???????, ???????, ????? ????, ?????????? ?? ????, ????? ?????? ???, ?????????? (???? ???? ???), ??? ????, ??? ?? ????, ????? ???? ?? ???????, ???? ?? ??????? ??? ?? ?????</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Milestones Section -->
+    <section id="milestones" class="py-20 bg-gradient-to-br from-rose-50 via-white to-sky-50">
+        <div class="container mx-auto px-6">
+            <div class="text-center mb-16">
+                <span class="inline-flex items-center px-4 py-1 mb-4 rounded-full text-xs font-semibold uppercase tracking-widest bg-white text-rose-500 shadow-sm" data-i18n="milestones.kicker">Milestones</span>
+                <h2 class="text-3xl md:text-4xl font-bold text-slate-900 mb-4" data-i18n="milestones.title">Professional Journey</h2>
+                <p class="text-slate-600 max-w-2xl mx-auto" data-i18n="milestones.subtitle">Highlights from Dr. MO. Shadab Khanâ€™s dedication to excellence in healthcare over the years.</p>
+                <div class="w-24 h-1 bg-gradient-to-r from-rose-500 via-pink-400 to-sky-400 mx-auto mt-6"></div>
+            </div>
+
+            <div class="milestone-timeline">
+                                <div class="milestone-line"></div>
+
+                <div class="milestone-item milestone-celebrate" data-milestone>
+                    <div class="milestone-dot"></div>
+                    <div class="milestone-info">
+                        <div class="milestone-meta">
+                            <span class="milestone-year" data-i18n="milestones.item1.year">2020</span>
+                            <h3 class="milestone-title" data-i18n="milestones.item1.title">Bachelor of Science</h3>
+                        </div>
+                        <p class="milestone-body" data-i18n="milestones.item1.body">Completed a three-year Bachelor of Science at Chhatrapati Shahu Ji Maharaj University, Kanpur.</p>
+                        <div class="milestone-confetti" aria-hidden="true">
+                            <span></span>
+                            <span></span>
+                            <span></span>
+                            <span></span>
+                            <span></span>
+                            <span></span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="milestone-item" data-milestone>
+                    <div class="milestone-dot"></div>
+                    <div class="milestone-info">
+                        <div class="milestone-meta">
+                            <span class="milestone-year" data-i18n="milestones.item2.year">2023</span>
+                            <h3 class="milestone-title" data-i18n="milestones.item2.title">Diploma in Community Medical Services</h3>
+                        </div>
+                        <p class="milestone-body" data-i18n="milestones.item2.body">Graduated from Global Medical Institute & Health Sciences with a diploma in community medical services.</p>
+                    </div>
+                </div>
+                <div class="milestone-item" data-milestone>
+                    <div class="milestone-dot"></div>
+                    <div class="milestone-info">
+                        <div class="milestone-meta">
+                            <span class="milestone-year" data-i18n="milestones.item4.year">Ongoing</span>
+                            <h3 class="milestone-title" data-i18n="milestones.item4.title">Clinical Training at Bath Hospital</h3>
+                        </div>
+                        <p class="milestone-body" data-i18n="milestones.item4.body">Continuing practical training at Bath Hospital, Palia Kalan to deepen community health expertise.</p>
+                    </div>
+                </div>
+                <div class="milestone-item" data-milestone>
+                    <div class="milestone-dot"></div>
+                    <div class="milestone-info">
+                        <div class="milestone-meta">
+                            <span class="milestone-year" data-i18n="milestones.item5.year">Ongoing</span>
+                            <h3 class="milestone-title" data-i18n="milestones.item5.title">BNYS Course in Progress</h3>
+                        </div>
+                        <p class="milestone-body" data-i18n="milestones.item5.body">Pursuing Bachelor of Naturopathy & Yogic Science at Sparsh Himalaya University, Uttarakhand with completion expected this year.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="py-20 bg-white">
+        <div class="container mx-auto px-6">
+            <div class="text-center mb-16">
+                <span class="inline-flex items-center px-4 py-1 mb-4 rounded-full text-xs font-semibold uppercase tracking-widest bg-rose-100 text-rose-600" data-i18n="contact.kicker">Stay Connected</span>
+                <h2 class="text-3xl md:text-4xl font-bold text-slate-900 mb-4" data-i18n="contact.title">Contact Us</h2>
+                <p class="text-slate-600 max-w-2xl mx-auto" data-i18n="contact.subtitle">Have questions or need medical advice? Reach out and our care team will support you right away.</p>
+                <div class="w-24 h-1 bg-gradient-to-r from-rose-500 via-pink-400 to-sky-400 mx-auto mt-6"></div>
+            </div>
+            
+            <div class="flex flex-col items-center">
+                <div class="w-full max-w-2xl">
+                    <div class="bg-gradient-to-br from-rose-50 via-white to-sky-50 p-8 rounded-3xl shadow-lg border border-white/60">
+                        <h3 class="text-2xl font-semibold text-slate-900 mb-6" data-i18n="contact.card.title">Get In Touch</h3>
+                        
+                        <div class="space-y-6">
+                            <div class="flex items-start">
+                                <div class="flex-shrink-0 bg-white p-3 rounded-2xl shadow-sm">
+                                    <i class="fas fa-map-marker-alt text-rose-500"></i>
+                                </div>
+                                <div class="ml-4">
+                                    <h4 class="font-medium text-slate-900" data-i18n="contact.card.location.title">Our Location</h4>
+                                    <p class="text-slate-600" data-i18n="contact.card.location.body">अफ़रोज क्लिनिक , निवास वहीद खान , जामा मस्जिद के पास , बबौरा रोड , नौगवां ,पलिया कलां 262902</p>
+                                    <a href="https://www.google.com/maps/dir/28.4796518,80.4883907/Afroz+clinic+Dr.+Shadab+khan,+near+jama+masjid+Naugawan,+Palia+kalan,+Trilok+Pur,+Uttar+Pradesh+262902/@28.4241276,80.5335668,13z/data=!3m1!4b1!4m9!4m8!1m1!4e1!1m5!1m1!1s0x39a1fdf5ad78bd8b:0x7a80bc476ed5b0bc!2m2!1d80.658803!2d28.36853?entry=ttu&g_ep=EgoyMDI1MTAwNC4wIKXMDSoASAFQAw%3D%3D" target="_blank" rel="noopener" class="mt-3 inline-flex items-center gap-2 text-rose-500 font-semibold hover:text-rose-600 transition">
+                                        <i class="fas fa-map-marked-alt"></i>
+                                        <span>लोकैशन देखने के लिए tap करें</span>
+                                    </a>
+                                </div>
+                            </div>
+                            
+                            <div class="flex items-start">
+                                <div class="flex-shrink-0 bg-white p-3 rounded-2xl shadow-sm">
+                                    <i class="fas fa-phone-alt text-sky-500"></i>
+                                </div>
+                                <div class="ml-4">
+                                    <h4 class="font-medium text-slate-900" data-i18n="contact.card.phone.title">Phone Numbers</h4>
+                                    <p class="text-slate-600" data-i18n="contact.card.phone.primary">7068251760</p>
+                                </div>
+                            </div>
+                            
+                            <div class="flex items-start">
+                                <div class="flex-shrink-0 bg-white p-3 rounded-2xl shadow-sm">
+                                    <i class="fas fa-clock text-sky-500"></i>
+                                </div>
+                                <div class="ml-4">
+                                    <h4 class="font-medium text-slate-900 mb-3" data-i18n="contact.card.hours.title">Clinic Hours</h4>
+                                    <div class="grid grid-cols-1 md:grid-cols-2 gap-3">
+                                        <div class="bg-white/80 border border-rose-50 rounded-2xl p-4 shadow-sm">
+                                            <p class="font-semibold text-slate-900" data-i18n="contact.card.hours.monday.label">Monday</p>
+                                            <p class="text-slate-600" data-i18n="contact.card.hours.morning">Morning: 6:00 AM â€“ 10:00 AM</p>
+                                            <p class="text-slate-600" data-i18n="contact.card.hours.evening">Evening: 7:00 PM â€“ 10:00 PM</p>
+                                        </div>
+                                        <div class="bg-white/80 border border-rose-50 rounded-2xl p-4 shadow-sm">
+                                            <p class="font-semibold text-slate-900" data-i18n="contact.card.hours.tuesday.label">Tuesday</p>
+                                            <p class="text-slate-600" data-i18n="contact.card.hours.morning">Morning: 6:00 AM â€“ 10:00 AM</p>
+                                            <p class="text-slate-600" data-i18n="contact.card.hours.evening">Evening: 7:00 PM â€“ 10:00 PM</p>
+                                        </div>
+                                        <div class="bg-white/80 border border-rose-50 rounded-2xl p-4 shadow-sm">
+                                            <p class="font-semibold text-slate-900" data-i18n="contact.card.hours.wednesday.label">Wednesday</p>
+                                            <p class="text-slate-600" data-i18n="contact.card.hours.morning">Morning: 6:00 AM â€“ 10:00 AM</p>
+                                            <p class="text-slate-600" data-i18n="contact.card.hours.evening">Evening: 7:00 PM â€“ 10:00 PM</p>
+                                        </div>
+                                        <div class="bg-white/80 border border-rose-50 rounded-2xl p-4 shadow-sm">
+                                            <p class="font-semibold text-slate-900" data-i18n="contact.card.hours.thursday.label">Thursday</p>
+                                            <p class="text-slate-600" data-i18n="contact.card.hours.morning">Morning: 6:00 AM â€“ 10:00 AM</p>
+                                            <p class="text-slate-600" data-i18n="contact.card.hours.evening">Evening: 7:00 PM â€“ 10:00 PM</p>
+                                        </div>
+                                        <div class="bg-white/80 border border-rose-50 rounded-2xl p-4 shadow-sm">
+                                            <p class="font-semibold text-slate-900" data-i18n="contact.card.hours.friday.label">Friday</p>
+                                            <p class="text-slate-600" data-i18n="contact.card.hours.morning">Morning: 6:00 AM â€“ 10:00 AM</p>
+                                            <p class="text-slate-600" data-i18n="contact.card.hours.evening">Evening: 7:00 PM â€“ 10:00 PM</p>
+                                        </div>
+                                        <div class="bg-white/80 border border-rose-50 rounded-2xl p-4 shadow-sm">
+                                            <p class="font-semibold text-slate-900" data-i18n="contact.card.hours.saturday.label">Saturday</p>
+                                            <p class="text-slate-600" data-i18n="contact.card.hours.morning">Morning: 6:00 AM â€“ 10:00 AM</p>
+                                            <p class="text-slate-600" data-i18n="contact.card.hours.evening">Evening: 7:00 PM â€“ 10:00 PM</p>
+                                        </div>
+                                        <div class="bg-white/80 border border-rose-50 rounded-2xl p-4 shadow-sm">
+                                            <p class="font-semibold text-slate-900" data-i18n="contact.card.hours.sunday.label">Sunday</p>
+                                            <p class="text-slate-600" data-i18n="contact.card.hours.morning">Morning: 6:00 AM â€“ 10:00 AM</p>
+                                            <p class="text-slate-600" data-i18n="contact.card.hours.evening">Evening: 7:00 PM â€“ 10:00 PM</p>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- CTA Section -->
+    <section class="py-12 bg-gradient-to-r from-rose-500 via-pink-500 to-sky-500 text-white">
+        <div class="container mx-auto px-6">
+            <div class="bg-white/10 backdrop-blur-md border border-white/20 rounded-3xl shadow-2xl px-8 py-10 md:py-14 max-w-xl mx-auto min-h-[22rem] flex flex-col items-center">
+                <p class="text-center text-xl md:text-2xl font-semibold mb-8" data-i18n="cta.credit">Website Created By ❤️ Samoon Ali</p>
+                <div class="flex flex-col items-center text-center gap-6 md:flex-row md:text-left md:items-center md:gap-8 w-full">
+                    <div class="flex justify-center md:justify-start w-full md:w-auto">
+                        <div class="w-40 h-40 md:w-44 md:h-44 rounded-full bg-white p-2.5 shadow-xl flex items-center justify-center">
+                            <img src="images/samoon ali.png" alt="Samoon Ali" class="w-full h-full object-cover rounded-full">
+                        </div>
+                    </div>
+                    <div class="flex-1 flex flex-col items-center md:items-start gap-3">
+                        <div class="text-3xl md:text-4xl font-bold leading-tight">सामून अली</div>
+                        <div class="text-xl md:text-2xl opacity-90">Samoon Ali</div>
+                        <div class="mt-2 flex items-center justify-center md:justify-start gap-4">
+                            <a href="tel:+919696277143" class="inline-flex items-center justify-center w-12 h-12 rounded-full bg-white text-rose-600 shadow-lg hover:bg-rose-100 transition" aria-label="Call Samoon Ali">
+                                <i class="fas fa-phone-alt text-xl"></i>
+                                <span class="sr-only" data-i18n="cta.call">Call Samoon Ali</span>
+                            </a>
+                            <a href="https://www.instagram.com/samoon_digital/" target="_blank" rel="noopener" class="inline-flex items-center justify-center w-12 h-12 rounded-full bg-white text-rose-600 shadow-lg hover:bg-rose-100 transition" aria-label="Visit Samoon Ali on Instagram">
+                                <i class="fab fa-instagram text-xl"></i>
+                                <span class="sr-only" data-i18n="cta.instagram">Visit Instagram Profile</span>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Back to Top Button -->
+    <button id="backToTop" class="fixed bottom-8 right-8 bg-rose-500 text-white w-12 h-12 rounded-full flex items-center justify-center shadow-lg hover:bg-rose-600 transition transform hover:-translate-y-1 focus:outline-none hidden" aria-label="Back to top">
+        <i class="fas fa-arrow-up"></i>
+    </button>
+
+
+    <script src="js/main.js"></script>
+</body>
+</html>
+
+
+
+
